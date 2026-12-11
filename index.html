@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Md. Mahabubul Hoque Siddiky | Academic Portfolio</title>
+
+    <meta name="description" content="Academic portfolio of Md. Mahabubul Hoque Siddiky, undergraduate student of Sciences of Hadith at International Islamic University Chittagong.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fa;
+            color: #263238;
+            line-height: 1.7;
+        }
+
+        /* Navigation */
+        header {
+            background: #12372a;
+            color: white;
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h2 {
+            font-size: 21px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 18px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #a3d9b1;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 85vh;
+            background: linear-gradient(135deg, #12372a, #1c6548);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero-content {
+            max-width: 750px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero h3 {
+            color: #b9e4c9;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 17px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #ffffff;
+            color: #12372a;
+            padding: 12px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 5px;
+        }
+
+        .btn:hover {
+            background: #b9e4c9;
+        }
+
+        /* General Sections */
+        section {
+            padding: 65px 8%;
+            scroll-margin-top: 75px;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #12372a;
+            font-size: 30px;
+            margin-bottom: 35px;
+        }
+
+        .container {
+            max-width: 1050px;
+            margin: auto;
+        }
+
+        /* About */
+        .about {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 3px 15px #0000000d;
+        }
+
+        /* Cards */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 4px solid #1c6548;
+            box-shadow: 0 3px 15px #0000000d;
+        }
+
+        .card h3 {
+            color: #1c6548;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            margin-bottom: 5px;
+        }
+
+        /* Skills */
+        .skill {
+            background: #e0ebe5;
+            padding: 10px 15px;
+            border-radius: 6px;
+            margin: 8px;
+            display: inline-block;
+            color: #12372a;
+            font-weight: bold;
+        }
+
+        /* Contact */
+        #contact {
+            background: white;
+        }
+
+        .contact-box {
+            text-align: center;
+            background: #f5f7fa;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        .contact-box a {
+            color: #1c6548;
+            text-decoration: none;
+        }
+
+        /* Footer */
+        footer {
+            background: #12372a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 10px;
+            }
+
+            nav a {
+                margin: 0;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 45px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <h2>Mahabubul Hoque</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#interests">Interests</a>
+            <a href="#skills">Skills</a>
+            <a href="#activities">Activities</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h3>WELCOME TO MY ACADEMIC PORTFOLIO</h3>
+
+            <h1>Md. Mahabubul Hoque Siddiky</h1>
+
+            <p>
+                Undergraduate Student of Sciences of Hadith
+                <br>
+                International Islamic University Chittagong
+            </p>
+
+            <a href="#about" class="btn">Explore My Portfolio</a>
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+    </section>
+
+    <!-- About Me -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+
+            <div class="about">
+                <p>
+                    I am an undergraduate student of Sciences of Hadith
+                    at the International Islamic University Chittagong.
+                    I am interested in Islamic knowledge, education,
+                    and sharing beneficial knowledge with others.
+                </p>
+
+                <p>
+                    I value honesty, responsibility, patience,
+                    and Islamic ethics. I believe that knowledge
+                    should be used for the benefit of individuals
+                    and society.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+
+            <div class="grid">
+
+                <div class="card">
+                    <h3>Bachelor of Shariah and Islamic Studies</h3>
+                    <p>International Islamic University Chittagong</p>
+                    <p>Subject: Sciences of Hadith</p>
+                    <p>Session: 2023 (Ongoing)</p>
+                </div>
+
+                <div class="card">
+                    <h3>Higher Secondary Certificate (HSC)</h3>
+                    <p>Hazera Taju College</p>
+                    <p>Group: Science</p>
+                    <p>GPA: 4.75 / 5.00</p>
+                    <p>Passing Year: 2021</p>
+                </div>
+
+                <div class="card">
+                    <h3>Secondary School Certificate (SSC)</h3>
+                    <p>Chakaria Grammar School</p>
+                    <p>Group: Science</p>
+                    <p>GPA: 4.83 / 5.00</p>
+                    <p>Passing Year: 2019</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Interests -->
+    <section id="interests">
+        <div class="container">
+            <h2 class="section-title">Academic Interests</h2>
+
+            <div class="grid">
+
+                <div class="card">
+                    <h3>Sciences of Hadith</h3>
+                    <p>Studying Hadith and its related Islamic sciences.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Islamic Studies</h3>
+                    <p>Learning about Islamic knowledge and teachings.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Qur'an and Sunnah</h3>
+                    <p>Understanding Islamic guidance through the Qur'an and Sunnah.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Islamic Education</h3>
+                    <p>Teaching, learning, and sharing beneficial knowledge.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+
+            <div style="text-align:center;">
+
+                <span class="skill">Graphic Design</span>
+                <span class="skill">Video Editing</span>
+                <span class="skill">MS Word</span>
+                <span class="skill">MS Excel</span>
+                <span class="skill">PowerPoint</span>
+                <span class="skill">English Communication</span>
+                <span class="skill">Arabic Communication</span>
+                <span class="skill">Teaching Children</span>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities -->
+    <section id="activities">
+        <div class="container">
+            <h2 class="section-title">Activities & Experience</h2>
+
+            <div class="grid">
+
+                <div class="card">
+                    <h3>Online Student Support Assistant</h3>
+                    <p>Taibah Academy</p>
+                    <p>Present</p>
+                </div>
+
+                <div class="card">
+                    <h3>Office Assistant</h3>
+                    <p>CFC Islamic Center</p>
+                    <p>Duration: 8 Months</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+
+            <div class="contact-box">
+
+                <p><strong>Email:</strong></p>
+                <p>
+                    <a href="mailto:mdmahabubulhoquesiddiky@gmail.com">
+                        mdmahabubulhoquesiddiky@gmail.com
+                    </a>
+                </p>
+
+                <br>
+
+                <p><strong>Phone:</strong></p>
+                <p>
+                    <a href="tel:+8801879916383">+8801879-916383</a>
+                </p>
+                <p>
+                    <a href="tel:+8801805561779">+8801805-561779</a>
+                </p>
+
+                <br>
+
+                <p><strong>Location:</strong></p>
+                <p>Bahaddarhat, Chandgaon, Chattogram, Bangladesh.</p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            &copy; 2026 Md. Mahabubul Hoque Siddiky.
+            All Rights Reserved.
+        </p>
+        <p>Academic Portfolio</p>
+    </footer>
+
+</body>
+</html>
